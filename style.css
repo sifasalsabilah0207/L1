@@ -1,0 +1,61 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: beige;
+}
+
+.header{
+    text-align: center;
+    margin: 0;
+    border: 2px solid ;
+    background-color: #d2691e;
+    color: whitesmoke;
+    padding: 10px;
+    margin: 20px ;
+}
+
+h2 {
+    color: #d2691e;
+    border-bottom: 2px solid #d2691e;
+    padding: 10px;
+    margin: 40px 2px 30px;
+}
+
+p {
+  line-height: 1.5;
+  word-spacing: 3px;
+    
+}
+
+.produk:hover{
+    color: #d2691e;
+
+}
+
+.produk-list {
+  margin-top: 10px;
+}
+
+.produk-item {
+  background-color: #ffe4c4;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.kontak{
+    margin: 8px;
+}
+
+a{
+    text-decoration: none;
+}
+
+footer {
+  background-color: #d2691e;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
